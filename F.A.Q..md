@@ -51,3 +51,13 @@ A place to have questions and solutions.
    ```
    -d `date +%F_%X`
    ```
+
+### 5. **Q:** On Windows, when running test suites with Asian characters on filenames or paths, the Output and Log panels show those characters with `??`. How to fix?
+
+  **A:** The problem happens because Windows does not use UTF-8 encoding (there are many different encodings), we don't have an easy solution to fix. You can create a command file, for example, `C:\Python37\Scripts\ride.cmd` with the following content:
+
+   ```
+   @echo off
+   set PYTHONIOENCODING=UTF-8
+   C:\Python37\python.exe -m robotide.__init__  %*
+   ```
