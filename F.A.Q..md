@@ -61,3 +61,7 @@ A place to have questions and solutions.
    set PYTHONIOENCODING=UTF-8
    C:\Python37\python.exe -m robotide.__init__  %*
    ```
+
+### 6. **Q:** I installed RIDE, on Python 3.8 but there are a lot of problems. Can this be fixed?
+ 
+  **A:** RIDE (currently version 1.7.4.1), is not compatible with Python 3.8. See the [Issues](https://github.com/robotframework/RIDE/issues?q=is%3Aopen+is%3Aissue+label%3APython3.8) with the tag **Python 3.8**.
