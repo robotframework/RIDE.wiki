@@ -21,13 +21,11 @@ A place to have questions and solutions.
 
 ### 3. **Q:** I installed RIDE, on Python 3.7 but it does not start, see below the error. How to start RIDE?
 
-    ```
     C:\>ride
     Traceback (most recent call last):
       File "C:\Program Files\Python37\Scripts\ride.py", line 21, in <module>
         from robotide import main
     ImportError: No module named robotide
-    ```
 
    **A:** A possible way to start RIDE is:
  
