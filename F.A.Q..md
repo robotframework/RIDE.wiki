@@ -64,6 +64,8 @@ A place to have questions and solutions.
  
   **A:** RIDE (currently version 1.7.4.1), is not compatible with Python 3.8. See the [Issues](https://github.com/robotframework/RIDE/issues?q=is%3Aopen+is%3Aissue+label%3APython3.8) with the tag **Python 3.8**.
 
+  **A:** Next version of RIDE, 2.0b1 or current development from `master` will support Python 3.8.
+
 ### 7.  **Q:** How do I install ride on CentOS 7?
   **A:** Robot installation instructions
 ## Python
