@@ -168,3 +168,8 @@ To ensure that all of the above installed correctly, use python3 -m pip list and
 `https://robotframework.org/robotframework/latest/libraries/BuiltIn.html`
 `https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html`
 `https://robotframework.org/robotframework/latest/libraries/Collections.html`
+
+### 8.  **Q:** Installation and execution of RIDE 1.7.4.1 fails after 23/April/2020. How to fix?
+  **A:** The execution of RIDE fails because wxPython was upgraded to version 4.1.0. This can be solved by installing the last compatible version 4.0.7.post2:
+
+`pip install -U --force wxPython==4.0.7.post2`
