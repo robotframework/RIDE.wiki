@@ -175,3 +175,12 @@ To ensure that all of the above installed correctly, use python3 -m pip list and
 `pip install -U --force wxPython==4.0.7.post2`
 
  **A:** A new version of RIDE (1.7.4.2) was released to have this wxPython version locked on 4.0.7.post2. First time users will have the correct version installed. Existing users don't need to upgrade RIDE, because this was the only change.
+
+### 9.  **Q:** I have no alternative, other than install wxPython 4.1 on Python 3.8, on my Ubuntu 20.04, but the below wxpython test program fails with the error: `ImportError: libSDL2-2.0.so.0: cannot open shared object file: No such file or directory`. What can I do to solve this?
+  **A:** The missing optional system library must be installed, and then the current (2.0b1.dev1) development version of RIDE:
+
+`sudo apt-get install libsdl1.2debian`
+
+`sudo pip install https://github.com/robotframework/RIDE/archive/master.zip`
+
+ There may be some problems with wxPython 4.1, specially at Grid Editor when typing. You should only use the Text Editor if that is the case.
