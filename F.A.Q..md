@@ -173,3 +173,5 @@ To ensure that all of the above installed correctly, use python3 -m pip list and
   **A:** The execution of RIDE fails because wxPython was upgraded to version 4.1.0. This can be solved by installing the last compatible version 4.0.7.post2:
 
 `pip install -U --force wxPython==4.0.7.post2`
+
+ **A:** A new version of RIDE (1.7.4.2) was released to have this wxPython version locked on 4.0.7.post2. First time users will have the correct version installed. Existing users don't need to upgrade RIDE, because this was the only change.
