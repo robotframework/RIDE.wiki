@@ -195,3 +195,25 @@ app.MainLoop()
 `sudo pip install https://github.com/robotframework/RIDE/archive/master.zip`
 
  There may be some problems with wxPython 4.1, specially at Grid Editor when typing. You should only use the Text Editor if that is the case.
+
+### 10.  **Q:** I have installed or updated [SeleniumLibrary](https://github.com/robotframework/SeleniumLibrary) to version 4.4.0, and there are missing keyword docs, or some keywords are not recognized as such. How can I fix this, so the keywords help or auto-complete works?
+  **A:** The easiest way to update this documentation is (all libraries keyword docs will have to re-generated, this may cause some delay when opening "for the first time" a test suite with a "new" Library import):
+
+1. With RIDE closed, delete the DB file at: `%APPDATA%\RobotFramework\ride\librarykeywords.db` or   `~/.robotframework/ride/librarykeywords.db` 
+2. Uninstall SeleniumLibrary 4.4.0 (you may need to use `sudo -H`):
+    `pip uninstall robotframework-seleniumlibrary`
+3. Start RIDE and open or create a basic test suite using SeleniumLibrary, for example:
+```robot
+*** Settings ***
+Library           SeleniumLibrary
+
+*** Test Cases ***
+SeleniumTest
+    Open Browser
+
+``` 
+4. On the test suite settings, there is the Library import statement with SeleniumLibrary on red color. Right click on it and use `Import Library Spec XML` to locate the SeleniumLibrary.xml file attached in this comment at [issue #2195](https://github.com/robotframework/RIDE/issues/2195#issuecomment-645505460).
+5. Install SeleniumLibrary 4.4.0 (you may need to use `sudo -H`):
+    `pip install robotframework-seleniumlibrary` 
+
+After some seconds, the red color changes to black and you can go to Grid Editor and use the keyword docs (`Open Browser` should be in blue color, or the one you selected for keywords).
