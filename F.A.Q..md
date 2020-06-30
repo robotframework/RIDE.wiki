@@ -217,3 +217,21 @@ SeleniumTest
     `pip install robotframework-seleniumlibrary` 
 
 After some seconds, the red color changes to black and you can go to Grid Editor and use the keyword docs (`Open Browser` should be in blue color, or the one you selected for keywords).
+
+**A:** Similarly, when using [SeleniumTestability plugin](https://github.com/rasjani/robotframework-seleniumtestability) the full documentation should be updated. Below are the instructions to generate the corrected document (example on a Linux shell). Like above, the resulting XML is attached to the issue.
+
+```shell
+$ sudo -H pip install robotframework-seleniumtestability
+$ 
+$ python -m robot.libdoc SeleniumLibrary::plugins=SeleniumTestability SeleniumTestabilityLibrary.xml
+$ sed -i "s/\: NoneType\=/\=/g" SeleniumTestabilityLibrary.xml
+$ sed -i "s/\: str\=/\=/g" SeleniumTestabilityLibrary.xml
+$ sed -i "s/\: str//g" SeleniumTestabilityLibrary.xml
+$ sed -i "s/\: typing.Union\[typing.Dict, NoneType\]//g" SeleniumTestabilityLibrary.xml
+$ sed -i "s/\: typing.Union\[str, NoneType\]//g" SeleniumTestabilityLibrary.xml
+$ sed -i "s/\: typing.Union\[selenium.webdriver.remote.webelement.WebElement, selenium.webdriver.support.event_firing_webdriver.EventFiringWebElement, str\]//g" SeleniumTestabilityLibrary.xml
+$ sed -i "s/\: bool//g" SeleniumTestabilityLibrary.xml
+$ sed -i "s/\: int//g" SeleniumTestabilityLibrary.xml
+$ sed -i "s/\: typing.Union\[bool, NoneType\]//g" SeleniumTestabilityLibrary.xml
+
+```
