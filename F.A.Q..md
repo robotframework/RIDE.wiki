@@ -235,3 +235,12 @@ $ sed -i "s/\: int//g" SeleniumTestabilityLibrary.xml
 $ sed -i "s/\: typing.Union\[bool, NoneType\]//g" SeleniumTestabilityLibrary.xml
 
 ```
+
+### 12.  **Q:** How can I install RIDE on Ubuntu 18.04 ?
+ **A:** One you have a Python 3 working environment you can simply install these two packages using *pip*
+```
+pip install -U https://extras.wxpython.org/wxPython4/extras/linux/gtk3/ubuntu-18.04/wxPython-4.1.0-cp36-cp36m-linux_x86_64.whl
+pip install -U https://github.com/robotframework/RIDE/archive/master.zip
+```
+Afterwards you will be asked to create a launcher on the desktop and you are set.
+ 
