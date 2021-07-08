@@ -11,7 +11,7 @@ Preconditions
 Python
 ------
 
-RIDE runs only on the regular Python_, not on Jython nor IronPython. **Python 2.7** is the minimum version. but RIDE 1.7.4 is the last version supporting Python 2.7. Please consider upgrading to Python 3.6 or 3.7. Python 3.8 WILL ONLY BE SUPPORTED ON FUTURE RIDE 2.0.
+RIDE runs only on the regular Python_, not on Jython nor IronPython. **Python 2.7** is the minimum version. but RIDE 1.7.4 is the last version supporting Python 2.7. Please consider upgrading to Python 3.6 or 3.7. Python 3.8 WILL ONLY BE SUPPORTED ON FUTURE RIDE 2.0. (already possible in current pre-release, 2.0b1)
 
 Most other operating systems than Windows have a recent enough Python installed by default. You can find Windows installers and plenty of other information from http://python.org.
 
