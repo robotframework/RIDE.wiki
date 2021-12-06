@@ -24,6 +24,7 @@
 11. Remember panels/windows positions (panels can be detached, and rearranged, but always starts in default positions)
       * Add option in Preferences to Reset to Default
 12. Make Project Tree and Files Explorer as Plugins, so they can be disabled or enabled.
+13. Make RIDE multi-file. Currently you can only edit one single file or element in a file.
 
 ## Grid features:
 
