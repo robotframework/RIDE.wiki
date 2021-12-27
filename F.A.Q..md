@@ -190,7 +190,7 @@ app.MainLoop()
 ```
   **A:** The missing optional system library must be installed, and then the current (2.0b1.dev1) development version of RIDE:
 
-`sudo apt-get install libsdl1.2debian`
+`sudo apt-get install libsdl1.2debian libsdl2.2`
 
 `sudo pip install https://github.com/robotframework/RIDE/archive/master.zip`
 
