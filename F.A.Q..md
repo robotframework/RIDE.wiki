@@ -245,9 +245,15 @@ pip install -U https://github.com/robotframework/RIDE/archive/master.zip
 Afterwards you will be asked to create a launcher on the desktop and you are set.
 
 ### 13.  **Q:** I have installed the development version (v2.0b2.dev5), but it is broken. How can I revert to a previous version?
- **A:** You can revert to any version by using the commit ID. See below the example to revert to a good development version ((v2.0b2.dev4).
+ **A:** You can revert to any version by using the commit ID. See below the example to revert to a good development version (v2.0b2.dev4).
 
 ```
 pip install -U https://github.com/robotframework/RIDE/archive/2b9aaab165027064e0940029cf616a6d92bfbf84.zip
 ```
- 
+
+### 14.  **Q:** I have installed the development version >= (v2.0b2.dev11) since June, 2022, but loading many Test Suite folders or files, became much more slower than before. How can I revert to a previous version?
+ **A:** You can revert to any version by using the commit ID. See below the example to revert to a good development version (v2.0b2.dev10). You will not have good indentation for some block keywords, and other fixes/improvements.
+
+```
+pip install -U https://github.com/robotframework/RIDE/archive/08c6a4ee8493bdcdbbc26e8d2a5138bf84f789f4.zip
+```
