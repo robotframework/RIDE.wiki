@@ -257,3 +257,7 @@ pip install -U https://github.com/robotframework/RIDE/archive/2b9aaab165027064e0
 ```
 pip install -U https://github.com/robotframework/RIDE/archive/08c6a4ee8493bdcdbbc26e8d2a5138bf84f789f4.zip
 ```
+
+### 15.  **Q:** I have recently installed the development version and wxPython 4.2.0, since then, the Grid Editor appears empty or faulty. How to fix?
+ **A:** wxPython 4.2.0 is causing problems in RIDE, and they are being analysed. You should downgrade wxPython to 4.1.1 to have the Grid Editor working again.
+
