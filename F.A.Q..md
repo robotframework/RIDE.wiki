@@ -261,3 +261,10 @@ pip install -U https://github.com/robotframework/RIDE/archive/08c6a4ee8493bdcdbb
 ### 15.  **Q:** I have recently installed the development version and wxPython 4.2.0, since then, the Grid Editor appears empty or faulty. How to fix?
  **A:** wxPython 4.2.0 is causing problems in RIDE, and they are being analysed. You should downgrade wxPython to 4.1.1 to have the Grid Editor working again.
 
+### 16.  **Q:** I have closed the Test Suites (tree) panel, and now I cannot restore it, even after restarting RIDE (current version 2.0b2)?
+ **A:** This is a bug in RIDE (and other problems are related to the Test Suites panel), and the workaround to fix is to delete the ``AUI Perspective`` line in the settings.cfg file. Follow the steps:
+
+1. With RIDE closed, open an editor to the settings file at: `%APPDATA%\RobotFramework\ride\settings.cfg` or   `~/.robotframework/ride/settings.cfg`
+2. Find the `AUI Perspective`` line and delete it
+3. Save and close the editor
+4. Start RIDE. The position of the panels File Explorer and Test Suites is restored.
