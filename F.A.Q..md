@@ -60,6 +60,8 @@ A place to have questions and solutions.
    C:\Python37\python.exe -m robotide.__init__  %*
    ```
 
+  **A:** Next version of RIDE, 2.0b3 or current development from `master` has this problem fixed [01-Dec-2022].
+
 ### 6. **Q:** I installed RIDE, on Python 3.8 but there are a lot of problems. Can this be fixed?
  
   **A:** RIDE (currently version 1.7.4.1), is not compatible with Python 3.8. See the [Issues](https://github.com/robotframework/RIDE/issues?q=is%3Aopen+is%3Aissue+label%3APython3.8) with the tag **Python 3.8**.
@@ -197,6 +199,7 @@ app.MainLoop()
  There may be some problems with wxPython 4.1, specially at Grid Editor when typing. You should only use the Text Editor if that is the case.
 
 ### 10.  **Q:** I have installed or updated [SeleniumLibrary](https://github.com/robotframework/SeleniumLibrary) to version 4.4.0, and there are missing keyword docs, or some keywords are not recognized as such. How can I fix this, so the keywords help or auto-complete works?
+  **A:** This question and the following answers and procedures are no longer applicable (2.0b2) [01-Dec-2022].
   **A:** The easiest way to update this documentation is (all libraries keyword docs will have to re-generated, this may cause some delay when opening "for the first time" a test suite with a "new" Library import):
 
 1. With RIDE closed, delete the DB file at: `%APPDATA%\RobotFramework\ride\librarykeywords.db` or   `~/.robotframework/ride/librarykeywords.db` 
@@ -259,6 +262,7 @@ pip install -U https://github.com/robotframework/RIDE/archive/08c6a4ee8493bdcdbb
 ```
 
 ### 15.  **Q:** I have recently installed the development version and wxPython 4.2.0, since then, the Grid Editor appears empty or faulty. How to fix?
+ **A:** This question and the following answer is no longer applicable (2.0b2) [01-Dec-2022].
  **A:** wxPython 4.2.0 is causing problems in RIDE, and they are being analysed. You should downgrade wxPython to 4.1.1 to have the Grid Editor working again.
 
 ### 16.  **Q:** I have closed the Test Suites (tree) panel, and now I cannot restore it, even after restarting RIDE (current version 2.0b2)?
