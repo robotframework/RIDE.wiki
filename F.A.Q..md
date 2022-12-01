@@ -200,6 +200,7 @@ app.MainLoop()
 
 ### 10.  **Q:** I have installed or updated [SeleniumLibrary](https://github.com/robotframework/SeleniumLibrary) to version 4.4.0, and there are missing keyword docs, or some keywords are not recognized as such. How can I fix this, so the keywords help or auto-complete works?
   **A:** This question and the following answers and procedures are no longer applicable (2.0b2) [01-Dec-2022].
+
   **A:** The easiest way to update this documentation is (all libraries keyword docs will have to re-generated, this may cause some delay when opening "for the first time" a test suite with a "new" Library import):
 
 1. With RIDE closed, delete the DB file at: `%APPDATA%\RobotFramework\ride\librarykeywords.db` or   `~/.robotframework/ride/librarykeywords.db` 
@@ -263,6 +264,7 @@ pip install -U https://github.com/robotframework/RIDE/archive/08c6a4ee8493bdcdbb
 
 ### 15.  **Q:** I have recently installed the development version and wxPython 4.2.0, since then, the Grid Editor appears empty or faulty. How to fix?
  **A:** This question and the following answer is no longer applicable (2.0b2) [01-Dec-2022].
+
  **A:** wxPython 4.2.0 is causing problems in RIDE, and they are being analysed. You should downgrade wxPython to 4.1.1 to have the Grid Editor working again.
 
 ### 16.  **Q:** I have closed the Test Suites (tree) panel, and now I cannot restore it, even after restarting RIDE (current version 2.0b2)?
