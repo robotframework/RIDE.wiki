@@ -274,3 +274,7 @@ pip install -U https://github.com/robotframework/RIDE/archive/08c6a4ee8493bdcdbb
 2. Find the `AUI Perspective`` line and delete it
 3. Save and close the editor
 4. Start RIDE. The position of the panels File Explorer and Test Suites is restored.
+
+### 17. **Q:** In RIDE 2.0b3, workspace auto reload not working. In RID 2.0b1, whenever there is a script changes using other editor (e.g. VS CODE), RIDE will prompt this alert, and it will reload the workspace to it latest version. However, this feature is not working anymore in RIDE 2.0b3. Kindly advice.
+![image](https://user-images.githubusercontent.com/96769111/213350538-d413d5ff-d378-4398-a7c9-5c492ace91b1.png)
+
