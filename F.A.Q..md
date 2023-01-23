@@ -278,3 +278,9 @@ pip install -U https://github.com/robotframework/RIDE/archive/08c6a4ee8493bdcdbb
 ### 17. **Q:** In RIDE 2.0b3, workspace auto reload not working. In RID 2.0b1, whenever there is a script changes using other editor (e.g. VS CODE), RIDE will prompt this alert, and it will reload the workspace to it latest version. However, this feature is not working anymore in RIDE 2.0b3. Kindly advice.
 ![image](https://user-images.githubusercontent.com/96769111/213350538-d413d5ff-d378-4398-a7c9-5c492ace91b1.png)
 
+### 18. **Q:** In RIDE 2.0b3, sometimes observed blank Grid Editor is appearing
+ **A:** Change initial comments with # to have a space following the # (do it in Text Editor Apply and save)
+Another drastic workaround: Close RIDE and Comment with a #  the assert at line 1017
+       File "c:\program files\python\lib\site-packages\robotide\lib\robot\parsing\model.py", line 1017, in __len__
+       assert seglen == cells_len
+
