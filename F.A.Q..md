@@ -284,3 +284,15 @@ Another drastic workaround: Close RIDE and Comment with a #  the assert at line 
        File "c:\program files\python\lib\site-packages\robotide\lib\robot\parsing\model.py", line 1017, in __len__
        assert seglen == cells_len
 
+
+### 19. **Q:** I had installed a development or pre-release version of RIDE, for example 2.0b3, and I did not receive the new 2.0 release pop-up at start. How to restore this?
+ **A:** You need to clear the time stamp in the settings file. Follow the steps:
+
+1. With RIDE closed, open an editor to the settings file at: `%APPDATA%\RobotFramework\ride\settings.cfg` or   `~/.robotframework/ride/settings.cfg`
+2. Find the line with last update check and delete it. For example: `last update check = 1677733333.4956899`
+3. Save and close the editor
+4. Start RIDE. 
+
+You should get the new release update pop-up, like below (with the color setting you defined ;) ):
+![image](https://user-images.githubusercontent.com/2866630/222496782-21cf4cea-a4f6-41d1-a8ac-9447a7fb4546.png)
+
