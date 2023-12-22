@@ -296,3 +296,7 @@ Another drastic workaround: Close RIDE and Comment with a #  the assert at line 
 You should get the new release update pop-up, like below (with the color setting you defined ;) ):
 ![image](https://user-images.githubusercontent.com/2866630/222496782-21cf4cea-a4f6-41d1-a8ac-9447a7fb4546.png)
 
+### 20. **Q:** I have Pygments installed, but still I don't have syntax colorization in Text Editor. Why?
+**A:** There may be some operating system rules that prevent Pygments to run. Ask you system Administrator to confirm and remove those restrictions.
+
+![image](https://github.com/robotframework/RIDE/assets/2866630/4f9e5a81-db0b-4066-96d7-61da009c5518)
