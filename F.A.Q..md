@@ -300,3 +300,8 @@ You should get the new release update pop-up, like below (with the color setting
 **A:** There may be some operating system rules that prevent Pygments to run. Ask you system Administrator to confirm and remove those restrictions.
 
 ![image](https://github.com/robotframework/RIDE/assets/2866630/4f9e5a81-db0b-4066-96d7-61da009c5518)
+
+### 21. **Q:** Using development version, 2.1dev41, I tried to change the language to French on a Linux Debian bullseye/sid with LXDE windows manager, but I got the error `Cannot set locale to language "French"`. How to fix this?
+**A:** Your system is missing the localization for the French language. You should try to change the system language to French, or add the language in the regional settings configuration panel.
+
+![image](https://github.com/robotframework/RIDE/assets/2866630/7066202e-1a64-4676-9cce-18d5b66b9dc4)
