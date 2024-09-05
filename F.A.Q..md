@@ -305,3 +305,6 @@ You should get the new release update pop-up, like below (with the color setting
 **A:** Your system is missing the localization for the French language. You should try to change the system language to French, or add the language in the regional settings configuration panel.
 
 ![image](https://github.com/robotframework/RIDE/assets/2866630/7066202e-1a64-4676-9cce-18d5b66b9dc4)
+
+### 22. **Q:** Using development version, 2.1.dev76 (env: Fedora Linux 40 with KDE Plasma 6, Python 3.12.5, wxPython 4.2.1). After expanding Settings in Test Cases or Keywords, and collapsing, the scrolling stops working, by using keys and not possible to use scroll bars because they disappear. How to solve this?
+**A:** To recover the correct scrolling, you should select another Test Case or Keyword, and return to the affected item.
