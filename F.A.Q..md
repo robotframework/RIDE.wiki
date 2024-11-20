@@ -307,4 +307,8 @@ You should get the new release update pop-up, like below (with the color setting
 ![image](https://github.com/robotframework/RIDE/assets/2866630/7066202e-1a64-4676-9cce-18d5b66b9dc4)
 
 ### 22. **Q:** Using development version, 2.1.dev76 (env: Fedora Linux 40 with KDE Plasma 6, Python 3.12.5, wxPython 4.2.1). After expanding Settings in Test Cases or Keywords, and collapsing, the scrolling stops working, by using keys and not possible to use scroll bars because they disappear. How to solve this?
+**A:** This problem should not happen after version 2.1.
 **A:** To recover the correct scrolling, you should select another Test Case or Keyword, and return to the affected item.
+
+### 23. **Q:** After Upgrading from 2.1.1, RIDE does not start. How to fix this?
+**A:** RIDE stopped starting because the important code to read the definitions in ``settings.cfg`` is missing. You can do the workaround as explained at  [Forum](https://forum.robotframework.org/t/announcing-the-release-of-ride-2-1-1-and-new-development-process/8096?u=helioguilherme66)
