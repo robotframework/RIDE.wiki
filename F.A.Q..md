@@ -311,7 +311,7 @@ You should get the new release update pop-up, like below (with the color setting
 
 **A:** To recover the correct scrolling, you should select another Test Case or Keyword, and return to the affected item.
 
-### 23. **Q:** After Upgrading from 2.1.1, RIDE does not start. How to fix this?
+### 23. **Q:** After Upgrading from 2.1.1 (or Development version), RIDE does not start. How to fix this?
 **A:** RIDE stopped starting because the important code to read the definitions in ``settings.cfg`` is missing. You can do the workaround as explained at  [Forum](https://forum.robotframework.org/t/announcing-the-release-of-ride-2-1-1-and-new-development-process/8096?u=helioguilherme66) and below:
 1. Download https://robotframework.transformidea.com/RIDE/packages/configobj.zip
 2. Extract to robotide/preferences/
