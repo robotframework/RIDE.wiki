@@ -325,4 +325,4 @@ You should get the new release update pop-up, like below (with the color setting
     1. Base install: `pipx install robotframework-seleniumlibrary`
     2. Since pipx installed software is in it's own virtual environment, be sure to _inject_ the needed software. In this case `pipx inject robotframework robotframework-seleniumlibrary`
 3. Install _robotframework-ride_ via _pipx_: `pipx install robotframework-ride`
-4. Inject _robotframework_ into _robotframework-ride: `pipx inject robotframework-ride robotframework`
+4. Inject _robotframework_ into _robotframework-ride_: `pipx inject robotframework-ride robotframework`
