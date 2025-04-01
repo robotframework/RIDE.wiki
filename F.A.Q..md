@@ -317,3 +317,12 @@ You should get the new release update pop-up, like below (with the color setting
 2. Extract to robotide/preferences/
 3. You should have something like:
 ```(python path)/site-packages/robotide/preferences/configobj```
+
+### 24. **Q:** How can I install and use RIDE with pipx?
+**A:** pipx is similar to pip, but is using virtual environments. We need a couple of extra steps, therefore:
+1. Install _robotframework_ via _pipx_ (if not done already): `pipx install robotframework`
+2. (Optional) Install _robotframework-seleniumdriver_ via _pipx_ (if not done already)
+    1. Base install: `pipx install robotframework-seleniumlibrary`
+    2. Since pipx installed software is in it's own virtual environment, be sure to _inject_ the needed software. In this case `pipx inject robotframework robotframework-seleniumlibrary`
+3. Install _robotframework-ride_ via _pipx_: `pipx install robotframework-ride`
+4. Inject _robotframework_ into _robotframework-ride: `pipx inject robotframework-ride robotframework`
