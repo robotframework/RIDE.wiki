@@ -326,3 +326,9 @@ You should get the new release update pop-up, like below (with the color setting
     2. Since pipx installed software is in it's own virtual environment, be sure to _inject_ the needed software. In this case `pipx inject robotframework robotframework-seleniumlibrary`
 3. Install _robotframework-ride_ via _pipx_: `pipx install robotframework-ride`
 4. Inject _robotframework_ into _robotframework-ride_: `pipx inject robotframework-ride robotframework`
+
+### 25. **Q:** After installing or upgrading RIDE to v2.1.4, it does not start or shows missing modules. How to fix this?
+**A:** Seems that the new packaging with `hatchling` was broken and some dependencies have not been installed. You can make v2.1.4 working by installing all dependencies with:
+```
+pip install -U -r https://raw.githubusercontent.com/robotframework/RIDE/refs/heads/master/requirements.txt
+```
